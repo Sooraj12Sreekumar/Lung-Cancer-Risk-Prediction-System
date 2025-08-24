@@ -63,6 +63,13 @@ The model correctly identifies *88% of actual cancer cases, making it clinically
 
 ---
 
+## Clone Repository
+
+```bash
+git clone https://github.com/Sooraj12Sreekumar/Lung-Cancer-Risk-Prediction-System.git
+cd Lung Cancer Risk Prediction System
+```
+
 ## Tools Used:
 
 - Python (Pandas, Numpy, Scikit-learn, Imbalanced-learn, Matplotlib/Seaborn).
